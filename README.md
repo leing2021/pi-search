@@ -226,4 +226,4 @@ It is intentionally small: search, fetch, evidence, safety.
 
 ## License
 
-MIT
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).

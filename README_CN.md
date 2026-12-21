@@ -227,6 +227,6 @@ npm run bench   # 发布基线：固定用例矩阵，自动与上一份存档�
 
 它刻意保持很小：搜索、抓取、证据、安全。
 
-## License
+## 许可证
 
-MIT
+本项目采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。
