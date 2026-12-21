@@ -1,5 +1,7 @@
 # pi-search
 
+[![MITNC Pulse](https://mitncpulse.dev/badges/1229516357.svg)](https://mitncpulse.dev/#repo/leing2021/pi-search)
+
 [English](README.md)
 
 一个为 [Pi Coding Agent](https://github.com/badlogic/pi-mono) 设计的最小化安全证据网关。

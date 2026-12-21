@@ -1,5 +1,7 @@
 # pi-search
 
+[![MITNC Pulse](https://mitncpulse.dev/badges/1229516357.svg)](https://mitncpulse.dev/#repo/leing2021/pi-search)
+
 [简体中文](README_CN.md)
 
 A minimal, secure evidence gateway for [Pi Coding Agent](https://github.com/badlogic/pi-mono).
